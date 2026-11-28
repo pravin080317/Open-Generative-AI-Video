@@ -21,8 +21,8 @@ export default async function RootLayout({ children }) {
   const { htmlLang } = getLocaleConfig(headerList.get('x-locale'));
 
   return (
-    <html lang={htmlLang}>
-      <body className={inter.variable}>{children}</body>
+    <html lang={htmlLang} suppressHydrationWarning>
+      <body className={inter.variable} suppressHydrationWarning>{children}</body>
     </html>
   );
 }

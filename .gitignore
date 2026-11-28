@@ -1,4 +1,6 @@
 # Logs
+.local-tools/
+productions/
 logs
 *.log
 npm-debug.log*

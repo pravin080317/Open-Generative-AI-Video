@@ -12,6 +12,10 @@
     "packages/Open-AI-Design-Agent/packages/design-agent"
   ],
   "scripts": {
+    "production": "node scripts/production.cjs",
+    "gemini:login": "node scripts/gemini-login.cjs",
+    "test:production": "node scripts/test-production.cjs",
+    "dev:local": "next dev --hostname 127.0.0.1",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
